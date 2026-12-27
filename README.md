@@ -8,11 +8,11 @@ Docente: Hamilton Rivera Flor
 
 ## Integrantes
 
-- John Alexander Guevara Santana
-- *(completar)*
-- *(completar)*
-- *(completar)*
-- *(completar)*
+- JULIANA AMAYA OCAMPO
+- CRISTIAN CAMILO CONTRERAS TORRES
+- JOHN ALEXANDER GUEVARA SANTANA
+- JOSE ANDERSON MORENO BUSTOS
+- DIEGO ALEJANDRO OCAMPO CASTAÑO
 
 ## Entregables
 
