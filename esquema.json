@@ -1,0 +1,292 @@
+{
+  "campos": {
+    "gender": {
+      "etiqueta": "Género",
+      "tipo": "categoria",
+      "opciones": [
+        "Female",
+        "Male"
+      ],
+      "equivalencias": {
+        "Female": "mujer",
+        "Male": "hombre"
+      },
+      "defecto": "Male"
+    },
+    "SeniorCitizen": {
+      "etiqueta": "¿Es adulto mayor?",
+      "tipo": "binaria_numerica",
+      "minimo": 0.0,
+      "maximo": 1.0,
+      "defecto": 0.0,
+      "equivalencias": {
+        "0": "no",
+        "1": "sí"
+      }
+    },
+    "Partner": {
+      "etiqueta": "¿Tiene pareja?",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "Dependents": {
+      "etiqueta": "¿Tiene personas a cargo?",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "tenure": {
+      "etiqueta": "Antigüedad (meses)",
+      "tipo": "entero",
+      "minimo": 0.0,
+      "maximo": 72.0,
+      "defecto": 29.0
+    },
+    "PhoneService": {
+      "etiqueta": "¿Tiene servicio telefónico?",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "Yes": "sí"
+      },
+      "defecto": "Yes"
+    },
+    "MultipleLines": {
+      "etiqueta": "¿Tiene varias líneas?",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "No phone service",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "No phone service": "no aplica (sin servicio telefónico)",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "InternetService": {
+      "etiqueta": "Tipo de internet",
+      "tipo": "categoria",
+      "opciones": [
+        "DSL",
+        "Fiber optic",
+        "No"
+      ],
+      "equivalencias": {
+        "DSL": "DSL",
+        "Fiber optic": "fibra óptica",
+        "No": "sin internet contratado"
+      },
+      "defecto": "Fiber optic"
+    },
+    "OnlineSecurity": {
+      "etiqueta": "Seguridad en línea",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "No internet service": "no aplica (sin internet contratado)",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "OnlineBackup": {
+      "etiqueta": "Copia de seguridad",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "No internet service": "no aplica (sin internet contratado)",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "DeviceProtection": {
+      "etiqueta": "Protección de equipos",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "No internet service": "no aplica (sin internet contratado)",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "TechSupport": {
+      "etiqueta": "Soporte técnico",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "No internet service": "no aplica (sin internet contratado)",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "StreamingTV": {
+      "etiqueta": "TV por streaming",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "No internet service": "no aplica (sin internet contratado)",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "StreamingMovies": {
+      "etiqueta": "Películas por streaming",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "No internet service": "no aplica (sin internet contratado)",
+        "Yes": "sí"
+      },
+      "defecto": "No"
+    },
+    "Contract": {
+      "etiqueta": "Tipo de contrato",
+      "tipo": "categoria",
+      "opciones": [
+        "Month-to-month",
+        "One year",
+        "Two year"
+      ],
+      "equivalencias": {
+        "Month-to-month": "mes a mes (sin permanencia)",
+        "One year": "contrato a un año",
+        "Two year": "contrato a dos años"
+      },
+      "defecto": "Month-to-month"
+    },
+    "PaperlessBilling": {
+      "etiqueta": "¿Factura electrónica?",
+      "tipo": "categoria",
+      "opciones": [
+        "No",
+        "Yes"
+      ],
+      "equivalencias": {
+        "No": "no",
+        "Yes": "sí"
+      },
+      "defecto": "Yes"
+    },
+    "PaymentMethod": {
+      "etiqueta": "Medio de pago",
+      "tipo": "categoria",
+      "opciones": [
+        "Bank transfer (automatic)",
+        "Credit card (automatic)",
+        "Electronic check",
+        "Mailed check"
+      ],
+      "equivalencias": {
+        "Bank transfer (automatic)": "transferencia bancaria (automático)",
+        "Credit card (automatic)": "tarjeta de crédito (automático)",
+        "Electronic check": "cheque electrónico (manual)",
+        "Mailed check": "cheque por correo (manual)"
+      },
+      "defecto": "Electronic check"
+    },
+    "MonthlyCharges": {
+      "etiqueta": "Cargo mensual",
+      "tipo": "decimal",
+      "minimo": 18.4,
+      "maximo": 118.75,
+      "defecto": 70.5
+    },
+    "TotalCharges": {
+      "etiqueta": "Total facturado histórico",
+      "tipo": "decimal",
+      "minimo": 0.0,
+      "maximo": 8684.8,
+      "defecto": 1394.92
+    }
+  },
+  "derivadas": {
+    "nota": "La app debe calcular estas 4 columnas antes de llamar al modelo.",
+    "codigo": [
+      "d['grupo_antiguedad'] = pd.cut(d['tenure'], bins=[-1,12,24,48,72],",
+      "    labels=['0-12 meses','13-24 meses','25-48 meses','49-72 meses']).astype(str)",
+      "SERV = ['OnlineSecurity','OnlineBackup','DeviceProtection','TechSupport','StreamingTV','StreamingMovies']",
+      "d['servicios_adicionales'] = (d[SERV] == 'Yes').sum(axis=1)",
+      "d['perfil_riesgo_alto'] = ((d['Contract']=='Month-to-month') &",
+      "    (d['PaymentMethod']=='Electronic check')).astype(int)",
+      "prom = np.where(d['tenure']>0, d['TotalCharges']/d['tenure'].replace(0,np.nan), d['MonthlyCharges'])",
+      "d['variacion_precio'] = (d['MonthlyCharges'] - prom).round(2)"
+    ]
+  },
+  "orden_columnas": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "grupo_antiguedad",
+    "servicios_adicionales",
+    "perfil_riesgo_alto",
+    "variacion_precio"
+  ],
+  "version_sklearn": "1.9.1"
+}

@@ -1,0 +1,41 @@
+{
+  "Regresión logística": {
+    "Umbral": 0.57,
+    "Exactitud": 0.7686,
+    "Precisión": 0.5478,
+    "Sensibilidad": 0.7353,
+    "Especificidad": 0.7807,
+    "F1": 0.6279,
+    "ROC-AUC": 0.8422,
+    "VN": 808,
+    "FP": 227,
+    "FN": 99,
+    "VP": 275
+  },
+  "Bosque aleatorio": {
+    "Umbral": 0.51,
+    "Exactitud": 0.7608,
+    "Precisión": 0.535,
+    "Sensibilidad": 0.7567,
+    "Especificidad": 0.7623,
+    "F1": 0.6268,
+    "ROC-AUC": 0.8422,
+    "VN": 789,
+    "FP": 246,
+    "FN": 91,
+    "VP": 283
+  },
+  "Red neuronal (MLP)": {
+    "Umbral": 0.25,
+    "Exactitud": 0.7452,
+    "Precisión": 0.513,
+    "Sensibilidad": 0.7888,
+    "Especificidad": 0.7295,
+    "F1": 0.6217,
+    "ROC-AUC": 0.8346,
+    "VN": 755,
+    "FP": 280,
+    "FN": 79,
+    "VP": 295
+  }
+}
