@@ -1,9 +1,14 @@
-# IMPORTANTE: la versión de scikit-learn debe ser EXACTAMENTE la misma con la
-# que se entrenaron los modelos .joblib. Si vuelve a entrenar en Colab, corra
-# la sección 3.7 del notebook, mire la versión que imprime y cámbiela aquí.
-# Si no coinciden, la app falla al cargar los modelos en Streamlit Cloud.
-streamlit==1.69.0
+# Dependencias de la app.
+#
+# IMPORTANTE — por qué numpy va fijado a la versión 2:
+# los modelos .joblib se entrenaron con numpy 2.x. Con numpy 1.x el modelo de
+# red neuronal NO carga: falla con "MT19937 is not a known BitGenerator module".
+#
+# scikit-learn sí va con versión exacta: es la librería que define las clases
+# que están dentro de los .joblib. Si cambia, los archivos pueden no cargar.
+
+streamlit>=1.50
 scikit-learn==1.9.1
-pandas==2.2.3
-numpy==1.26.4
-joblib==1.4.2
+numpy>=2.0,<3
+pandas>=2.2
+joblib>=1.4
