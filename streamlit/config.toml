@@ -1,0 +1,8 @@
+# Tema institucional CUN. Define el color de acento de los controles nativos
+# (deslizador, pestaña activa, radios), que no se puede cambiar con CSS.
+[theme]
+primaryColor = "#047835"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f8f1"
+textColor = "#191919"
+font = "sans serif"
